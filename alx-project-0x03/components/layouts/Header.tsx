@@ -3,7 +3,7 @@ import Button from "../common/Button";
 
 const Header: React.FC = () => {
   return (
-    <header className="fixed w-full bg-white shadow-md">
+    <header className="sticky top-0 z-10 w-full bg-white shadow-md">
       <div className="container mx-auto flex justify-between items-center py-6 px-4 md:px-8">
         <Link href="/" className="text-3xl md:text-5xl font-bold text-gray-800 tracking-tight">
           Splash App
